@@ -174,6 +174,11 @@ const testCases = [
         input: 'PV = nRT yodhaa mee prashnaya visadhanna',
         expected: 'PV = nRT යොදා මේ ප්‍රශ්නය විසදන්න'
     },
+    {
+        id: 'Pos_UI_0001',
+        input: 'aeya wedding ekata yanna suudhaanam viya',
+        expected: 'ඇය wedding එකට යන්න සූදානම් විය'
+    },
 ]
 
 test.describe("SwiftTranslator - Positive functional tests", () => {
